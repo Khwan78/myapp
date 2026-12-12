@@ -1,1 +1,1 @@
-const title = "ระบบร้านค้าา v2.0";
+const title = "2.0-Stable";
