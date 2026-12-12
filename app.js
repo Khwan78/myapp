@@ -1,1 +1,1 @@
-const title = "2.0-Stable";
+const title = "2.0-stable";
